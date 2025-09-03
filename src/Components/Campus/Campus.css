@@ -1,0 +1,35 @@
+.campus {
+  margin: 80px auto;
+  width: 90%;
+  text-align: center;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center; /* center all images in one line */
+  gap: 20px; /* spacing between images */
+  margin-bottom: 30px;
+}
+
+.gallery img {
+  width: 22%;   /* equal size */
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.campus .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 auto;
+}
+@media (max-width:800px)
+{
+  .gallery{
+    flex-wrap: wrap;
+  }
+  .gallery img{
+    width: 48%;
+    margin-bottom: 25px;
+  }
+}
